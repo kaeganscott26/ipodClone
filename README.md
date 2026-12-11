@@ -1,4 +1,4 @@
-##nano iPod Clone##
+# #nano iPod Clone
 
 A browser-based media player styled after the iPod nano. Import and play local audio and video files without uploading them to a server.
 
